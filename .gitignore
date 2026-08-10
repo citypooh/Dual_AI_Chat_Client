@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Build output
+bin/
+*.class
+
+# Dependencies (see README for download instructions)
+lib/*.jar
+
+# Runtime artifacts — the SQLite file is created on first launch
+conversations.db
+*.db
+
+# Eclipse / IDE
+.settings/
+.vscode/
+.idea/
